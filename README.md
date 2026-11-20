@@ -1,6 +1,6 @@
 # Mëso Shqip — Albanian Dialect Learner (PWA)
 
-Une application web progressive (PWA) épurée et moderne conçue pour apprendre l'albanais écrit (**Gheg** et **Tosk**) à partir des **152 phrases essentielles** du guide de conversation, 100% axée sur la lecture, la mémorisation et le rappel actif écrit.
+Une application web progressive (PWA) épurée et moderne conçue pour apprendre l'albanais écrit (**Gheg** et **Tosk**) à partir des **127 phrases essentielles et pratiques** du guide de conversation (nettoyées des phrases méta, doublons et anecdotes hors-sujet), 100% axée sur la lecture, la mémorisation et le rappel actif écrit.
 
 ---
 
@@ -17,7 +17,7 @@ Une application web progressive (PWA) épurée et moderne conçue pour apprendre
      - **Étape 3 : Production active** (Français vers Albanais écrit).
    - Intervalles de révision calculés automatiquement (1 jour, 3 jours, 7 jours, etc.).
 
-3. **Bibliothèque Complète des 152 Phrases :**
+3. **Bibliothèque Complète des 127 Phrases :**
    - Recherche instantanée multi-langue (Français, Gheg, Tosk).
    - Filtres par chapitres thématiques (Salutations, Voyages, Restaurant, Travail, etc.).
    - Système de favoris (étoile) pour marquer les phrases difficiles.
@@ -32,7 +32,7 @@ Une application web progressive (PWA) épurée et moderne conçue pour apprendre
 
 ## 📂 Fichiers du Projet
 
-- `albanian_phrasebook.json` : Le fichier JSON complet extrait du document (152 phrases avec id, français, gheg, tosk, catégorie et notes linguistiques).
+- `albanian_phrasebook.json` : Le fichier JSON complet (127 phrases utiles avec id, français, gheg, tosk, catégorie et notes linguistiques).
 - `src/data/albanian_phrasebook.json` : Le dataset intégré dans l'application web.
 - `src/lib/srs.ts` : Algorithme de répétition espacée (SM-2) et gestion de la persistance (`localStorage`).
 - `src/components/` : Interface utilisateur (Header, Flashcards, Bibliothèque, Modales de stats et d'explications dialectales).

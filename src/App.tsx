@@ -134,6 +134,7 @@ export function App() {
           }
         }}
         streak={appState.stats.streak}
+        totalPhrasesCount={phrases.length}
         onOpenDialectInfo={() => setShowDialectModal(true)}
       />
 

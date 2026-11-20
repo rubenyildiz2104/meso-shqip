@@ -5,7 +5,7 @@ const phrases = [
   // Page 1: 1 - 23
   {
     id: 1,
-    french: "Accueillir!",
+    french: "Bienvenue !",
     gheg: "Mirë se vjen!",
     tosk: "Mirë se vini!",
     category: "Premiers Pas & Salutations",
@@ -1233,6 +1233,27 @@ const phrases = [
   }
 ];
 
+const EXCLUDED_IDS = new Set([
+  // Groupe 1 : Méta-phrases sur le document / apprentissage
+  9, 10, 11, 12, 13, 14, 149, 150, 151, 152,
+  // Groupe 2 : Doublons stricts
+  34, 35, 76, 82,
+  // Groupe 3 : Anecdotes et phrases trop spécifiques
+  7, 92, 93, 101, 110, 111, 112, 113, 142, 143, 89
+]);
+
+const cleanedPhrases = phrases
+  .filter((p) => !EXCLUDED_IDS.has(p.id))
+  .map((p, index) => ({
+    id: index + 1,
+    originalId: p.id,
+    french: p.french,
+    gheg: p.gheg,
+    tosk: p.tosk,
+    category: p.category,
+    notes: p.notes
+  }));
+
 const dialectInfo = {
   shkumbinRiver: "Dividing line in central Albania separating Gheg (north) and Tosk (south)",
   gheg: {
@@ -1258,15 +1279,15 @@ const dialectInfo = {
 };
 
 const outputData = {
-  title: "152 Essential Sentences for Conversational Albanian",
+  title: "Phrases Essentielles pour l'Albanais Parlé",
   edition: "French Edition - Gheg & Tosk Dialects",
-  totalCount: phrases.length,
+  totalCount: cleanedPhrases.length,
   dialectInfo,
-  phrases
+  phrases: cleanedPhrases
 };
 
 fs.mkdirSync('src/data', { recursive: true });
 fs.writeFileSync('src/data/albanian_phrasebook.json', JSON.stringify(outputData, null, 2), 'utf-8');
 fs.writeFileSync('albanian_phrasebook.json', JSON.stringify(outputData, null, 2), 'utf-8');
 
-console.log(`Successfully generated dataset with ${phrases.length} phrases!`);
+console.log(`Successfully generated dataset with ${cleanedPhrases.length} phrases (removed ${phrases.length - cleanedPhrases.length} useless phrases)!`);

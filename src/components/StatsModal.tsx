@@ -117,7 +117,7 @@ export const StatsModal: React.FC<StatsModalProps> = ({
         {/* Progress Stages Breakdown */}
         <div className="bg-slate-950 p-4 rounded-2xl border border-slate-800 mb-6">
           <h3 className="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3">
-            État des 152 phrases
+            État des {totalPhrasesCount} phrases
           </h3>
 
           <div className="space-y-2.5 text-xs">

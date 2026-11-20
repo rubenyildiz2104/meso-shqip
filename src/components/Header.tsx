@@ -8,6 +8,7 @@ interface HeaderProps {
   activeTab: 'study' | 'library' | 'stats';
   onTabChange: (tab: 'study' | 'library' | 'stats') => void;
   streak: number;
+  totalPhrasesCount?: number;
   onOpenDialectInfo: () => void;
 }
 
@@ -17,6 +18,7 @@ export const Header: React.FC<HeaderProps> = ({
   activeTab,
   onTabChange,
   streak,
+  totalPhrasesCount = 127,
   onOpenDialectInfo,
 }) => {
   return (
@@ -40,7 +42,7 @@ export const Header: React.FC<HeaderProps> = ({
                   Mëso Shqip
                 </h1>
                 <p className="text-[10px] text-slate-400 font-medium hidden sm:block">
-                  152 Phrases Clés • Gheg & Tosk
+                  {totalPhrasesCount} Phrases Clés • Gheg & Tosk
                 </p>
               </div>
             </div>
@@ -113,7 +115,7 @@ export const Header: React.FC<HeaderProps> = ({
               }`}
             >
               <BookOpen className="w-3.5 h-3.5" />
-              <span>Bibliothèque (152)</span>
+              <span>Bibliothèque ({totalPhrasesCount})</span>
             </button>
 
             <button
