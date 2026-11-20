@@ -1,7 +1,7 @@
 {
   "title": "Phrases Essentielles pour l'Albanais Parlé",
   "edition": "French Edition - Gheg & Tosk Dialects",
-  "totalCount": 127,
+  "totalCount": 115,
   "dialectInfo": {
     "shkumbinRiver": "Dividing line in central Albania separating Gheg (north) and Tosk (south)",
     "gheg": {
@@ -73,24 +73,6 @@
     },
     {
       "id": 6,
-      "originalId": 6,
-      "french": "Combien de langues parlez-vous ?",
-      "gheg": "Sa gjuhë flet? / Sa gjuhë i fol?",
-      "tosk": "Sa gjuhë flet?",
-      "category": "Premiers Pas & Salutations",
-      "notes": "En gheg 'fol' est souvent employé pour le verbe parler."
-    },
-    {
-      "id": 7,
-      "originalId": 8,
-      "french": "Apprendre les langues est facile.",
-      "gheg": "Mësimi i gjuhëve është i lehtë.",
-      "tosk": "Mësimi i gjuhëve është i lehtë.",
-      "category": "Premiers Pas & Salutations",
-      "notes": "Identique dans les deux dialectes."
-    },
-    {
-      "id": 8,
       "originalId": 15,
       "french": "D'où venez-vous?",
       "gheg": "Prej kahit je?",
@@ -99,7 +81,7 @@
       "notes": "Gheg 'Prej kahit je?' vs Tosk 'Nga je?'."
     },
     {
-      "id": 9,
+      "id": 7,
       "originalId": 16,
       "french": "Je viens de ___________.",
       "gheg": "Unë jom prej ___________.",
@@ -108,7 +90,7 @@
       "notes": "Verbe être + préposition: Gheg 'jom prej' vs Tosk 'jam nga'."
     },
     {
-      "id": 10,
+      "id": 8,
       "originalId": 17,
       "french": "Où habitez-vous actuellement ?",
       "gheg": "Ku jeton qitash (tash)?",
@@ -117,7 +99,7 @@
       "notes": "'Maintenant': Gheg 'qitash' ou 'tash' vs Tosk 'tani'."
     },
     {
-      "id": 11,
+      "id": 9,
       "originalId": 18,
       "french": "J'habite à ___________.",
       "gheg": "Unë jetoj në ___________.",
@@ -126,7 +108,7 @@
       "notes": "Identique dans les deux dialectes."
     },
     {
-      "id": 12,
+      "id": 10,
       "originalId": 19,
       "french": "Je ne connais pas cette ville.",
       "gheg": "Unë nuk e di qatë qytet.",
@@ -135,7 +117,7 @@
       "notes": "Gheg utilise 'qatë' pour 'cette' et 'di', Tosk utilise 'atë' et 'njoh'."
     },
     {
-      "id": 13,
+      "id": 11,
       "originalId": 20,
       "french": "À quoi ressemble la ville ?",
       "gheg": "Qysh është qyteti?",
@@ -144,7 +126,7 @@
       "notes": "Gheg 'Qysh' vs Tosk 'Si'."
     },
     {
-      "id": 14,
+      "id": 12,
       "originalId": 21,
       "french": "C'est une petite ville, mais elle est magnifique.",
       "gheg": "Është një qytet i vogël ama i bukur.",
@@ -153,7 +135,7 @@
       "notes": "Conjonction 'mais': Gheg 'ama' vs Tosk 'por'."
     },
     {
-      "id": 15,
+      "id": 13,
       "originalId": 22,
       "french": "Elle possède trois plages.",
       "gheg": "I ka tri pllazha.",
@@ -162,7 +144,7 @@
       "notes": "Gheg 'pllazha' (féminin pluriel avec ll) vs Tosk 'plazhe'."
     },
     {
-      "id": 16,
+      "id": 14,
       "originalId": 23,
       "french": "J'habite à côté d'une des plages.",
       "gheg": "Unë jetoj afër një prej plazhëve.",
@@ -171,7 +153,7 @@
       "notes": "Gheg 'afër' vs Tosk 'pranë'."
     },
     {
-      "id": 17,
+      "id": 15,
       "originalId": 24,
       "french": "Est-ce un bon endroit pour surfer ?",
       "gheg": "A është ven i mirë për me surf?",
@@ -180,7 +162,7 @@
       "notes": "Gheg 'ven' (chute du 'd' final en gheg) vs Tosk 'vend'."
     },
     {
-      "id": 18,
+      "id": 16,
       "originalId": 25,
       "french": "Une seule des trois plages est propice au surf.",
       "gheg": "Veq një prej tre pllazheve është i mirë për surfim.",
@@ -189,7 +171,7 @@
       "notes": "'Seulement': Gheg 'veq' vs Tosk 'vetëm'."
     },
     {
-      "id": 19,
+      "id": 17,
       "originalId": 26,
       "french": "Aimes-tu le surf ?",
       "gheg": "A të pëlqen (t'pelqen) surfimi?",
@@ -198,7 +180,7 @@
       "notes": "La particule interrogative 'A' est très fréquente en gheg."
     },
     {
-      "id": 20,
+      "id": 18,
       "originalId": 27,
       "french": "Aimez-vous voyager ?",
       "gheg": "A të pëlqen me udhëtu?",
@@ -207,7 +189,7 @@
       "notes": "Gheg 'me udhëtu' (infinitif avec me) vs Tosk 'të udhëtosh' (subjonctif)."
     },
     {
-      "id": 21,
+      "id": 19,
       "originalId": 28,
       "french": "J'aime voyager.",
       "gheg": "Mpëlqen më udhëtu.",
@@ -216,7 +198,7 @@
       "notes": "Gheg 'më udhëtu' vs Tosk 'të udhëtoj'."
     },
     {
-      "id": 22,
+      "id": 20,
       "originalId": 29,
       "french": "Vous voyagez beaucoup ?",
       "gheg": "A udhëton shumë?",
@@ -225,7 +207,7 @@
       "notes": "Identique dans les deux dialectes."
     },
     {
-      "id": 23,
+      "id": 21,
       "originalId": 30,
       "french": "Je voyage beaucoup.",
       "gheg": "Unë udhëtoj shumë.",
@@ -234,7 +216,7 @@
       "notes": "Identique dans les deux dialectes."
     },
     {
-      "id": 24,
+      "id": 22,
       "originalId": 31,
       "french": "Vous êtes ici en vacances ?",
       "gheg": "A je këtu për pushime?",
@@ -243,7 +225,7 @@
       "notes": "Gheg 'për pushime' vs Tosk 'me pushime'."
     },
     {
-      "id": 25,
+      "id": 23,
       "originalId": 32,
       "french": "Non, je suis ici en voyage d'affaires. Et vous ?",
       "gheg": "Jo, jom këtu për një udhëtim pune. E ti?",
@@ -252,7 +234,7 @@
       "notes": "Gheg 'jom ... E ti?' vs Tosk 'jam ... Po ti?'."
     },
     {
-      "id": 26,
+      "id": 24,
       "originalId": 33,
       "french": "J'habite ici. Je suis d'ici.",
       "gheg": "Unë jetoj këtu. Unë jom prej këtuhit.",
@@ -261,7 +243,7 @@
       "notes": "Gheg 'jom prej këtuhit' vs Tosk 'jam nga këtu'."
     },
     {
-      "id": 27,
+      "id": 25,
       "originalId": 36,
       "french": "Parlez-moi davantage de vous.",
       "gheg": "Tregom ma shumë për veten tonde.",
@@ -270,7 +252,7 @@
       "notes": "Gheg 'Tregom ma shumë ... tonde' vs Tosk 'Më trego më shumë ... tënde'."
     },
     {
-      "id": 28,
+      "id": 26,
       "originalId": 37,
       "french": "Alors, que faites-vous ici ?",
       "gheg": "E pra, çka po bon këtu?",
@@ -279,7 +261,7 @@
       "notes": "Gheg 'çka po bon' vs Tosk 'çfarë po bën'."
     },
     {
-      "id": 29,
+      "id": 27,
       "originalId": 38,
       "french": "Vraiment ? C'est intéressant !",
       "gheg": "Përnime? Kjo është interesant!",
@@ -288,7 +270,7 @@
       "notes": "'Vraiment': Gheg 'Përnime?' vs Tosk 'Vërtet?'."
     },
     {
-      "id": 30,
+      "id": 28,
       "originalId": 39,
       "french": "Combien de temps restez-vous ici ?",
       "gheg": "Sa kohë ki me nejt këtu?",
@@ -297,7 +279,7 @@
       "notes": "Futur: Gheg 'ki me nejt' (avoir + me + part.) vs Tosk 'do të qëndroni' (do të + subjonctif)."
     },
     {
-      "id": 31,
+      "id": 29,
       "originalId": 40,
       "french": "Je resterai ici trois jours de plus.",
       "gheg": "Kom me nejt këtu edhe tri ditë.",
@@ -306,7 +288,7 @@
       "notes": "Futur en Gheg 'Kom me nejt' (nejt = rester) vs Tosk 'Do të rri'."
     },
     {
-      "id": 32,
+      "id": 30,
       "originalId": 41,
       "french": "Je pars lundi.",
       "gheg": "Kom me u nis t'hanën.",
@@ -315,7 +297,7 @@
       "notes": "'Lundi': Gheg 't'hanën' (e hânë) vs Tosk 'të hënën'."
     },
     {
-      "id": 33,
+      "id": 31,
       "originalId": 42,
       "french": "Où séjournes-tu?",
       "gheg": "Ku je tu nejt?",
@@ -324,7 +306,7 @@
       "notes": "Aspect continu: Gheg 'je tu nejt' vs Tosk 'po qëndroni'."
     },
     {
-      "id": 34,
+      "id": 32,
       "originalId": 43,
       "french": "Je loge dans un hôtel, à 5 minutes d'ici.",
       "gheg": "Jom tu nejt me një hotel, pesë minuta larg prej këtuhit.",
@@ -333,7 +315,7 @@
       "notes": "Gheg 'Jom tu nejt me një hotel ... prej këtuhit' vs Tosk 'Po qëndroj në një hotel ... nga këtu'."
     },
     {
-      "id": 35,
+      "id": 33,
       "originalId": 44,
       "french": "Mon appartement n'est pas loin d'ici.",
       "gheg": "Apartamenti jem nuk është shumë larg prej këtuhit.",
@@ -342,7 +324,7 @@
       "notes": "Gheg 'jem ... prej këtuhit' vs Tosk 'im ... nga këtu'."
     },
     {
-      "id": 36,
+      "id": 34,
       "originalId": 45,
       "french": "Cette table est-elle libre ?",
       "gheg": "A është e lirë qikjo tavolinë?",
@@ -351,7 +333,7 @@
       "notes": "Démonstratif: Gheg 'qikjo' vs Tosk 'kjo'."
     },
     {
-      "id": 37,
+      "id": 35,
       "originalId": 46,
       "french": "Avez-vous une table pour deux personnes ?",
       "gheg": "A keni një tavolinë për dy persona?",
@@ -360,7 +342,7 @@
       "notes": "Identique dans les deux dialectes."
     },
     {
-      "id": 38,
+      "id": 36,
       "originalId": 47,
       "french": "Puis-je voir le menu ?",
       "gheg": "A muj me pa menunë?",
@@ -369,7 +351,7 @@
       "notes": "Pouvoir + voir: Gheg 'A muj me pa' vs Tosk 'A mund ta shoh'."
     },
     {
-      "id": 39,
+      "id": 37,
       "originalId": 48,
       "french": "Je voudrais commander, s'il vous plaît.",
       "gheg": "Kisha pas qef me porosit, tlutem.",
@@ -378,7 +360,7 @@
       "notes": "Gheg 'Kisha pas qef me porosit, tlutem' (litt. j'aurais eu envie de commander) vs Tosk 'Do të doja të porosisja, ju lutem'."
     },
     {
-      "id": 40,
+      "id": 38,
       "originalId": 49,
       "french": "Voulez-vous quelque chose à boire ?",
       "gheg": "A don me pi diçka?",
@@ -387,7 +369,7 @@
       "notes": "Gheg 'A don me pi' vs Tosk 'A do ... për të pirë'."
     },
     {
-      "id": 41,
+      "id": 39,
       "originalId": 50,
       "french": "Puis-je avoir un verre d'eau, s'il vous plaît ?",
       "gheg": "A bon një gotë me ujë, tlutem?",
@@ -396,7 +378,7 @@
       "notes": "Gheg formule familière 'A bon...' vs Tosk 'A mund të kem...'."
     },
     {
-      "id": 42,
+      "id": 40,
       "originalId": 51,
       "french": "Non, merci. Je ne bois pas.",
       "gheg": "Jo, faleminderit. Unë nuk pi.",
@@ -405,7 +387,7 @@
       "notes": "Identique dans les deux dialectes."
     },
     {
-      "id": 43,
+      "id": 41,
       "originalId": 52,
       "french": "Puis-je payer par carte ?",
       "gheg": "A muj me pagu me kartel?",
@@ -414,7 +396,7 @@
       "notes": "Gheg 'A muj me pagu me kartel' vs Tosk 'A mund të paguaj me kartë'."
     },
     {
-      "id": 44,
+      "id": 42,
       "originalId": 53,
       "french": "Où sont les toilettes ?",
       "gheg": "Ku është banjo?",
@@ -423,7 +405,7 @@
       "notes": "Gheg 'banjo' vs Tosk 'tualeti'."
     },
     {
-      "id": 45,
+      "id": 43,
       "originalId": 54,
       "french": "Avez-vous déjà goûté la nourriture ici ?",
       "gheg": "A e keni provu ushqimin këtu?",
@@ -432,7 +414,7 @@
       "notes": "Participe passé: Gheg 'provu' (chute du -ar) vs Tosk 'provuar'."
     },
     {
-      "id": 46,
+      "id": 44,
       "originalId": 55,
       "french": "Qu'en pensez-vous ?",
       "gheg": "Çka menon për këta?",
@@ -441,7 +423,7 @@
       "notes": "Gheg 'Çka menon për këta' vs Tosk 'Çfarë mendoni për këtë'."
     },
     {
-      "id": 47,
+      "id": 45,
       "originalId": 56,
       "french": "C'est intéressant.",
       "gheg": "Është interesant.",
@@ -450,7 +432,7 @@
       "notes": "Gheg utilise souvent la terminaison masculine invariée 'interesant', Tosk accorde 'interesante'."
     },
     {
-      "id": 48,
+      "id": 46,
       "originalId": 57,
       "french": "Avez-vous des projets pour le week-end ?",
       "gheg": "A keni plane për vikend?",
@@ -459,7 +441,7 @@
       "notes": "Gheg emprunte 'vikend', Tosk emploie le terme standard 'fundjavën'."
     },
     {
-      "id": 49,
+      "id": 47,
       "originalId": 58,
       "french": "Ce fut un plaisir de vous parler.",
       "gheg": "Mvjen mirë që na ra me fol.",
@@ -468,7 +450,7 @@
       "notes": "Gheg expression idiomatique 'na ra me fol' (il nous est arrivé de parler) vs Tosk 'Ka qenë kënaqësi'."
     },
     {
-      "id": 50,
+      "id": 48,
       "originalId": 59,
       "french": "Êtes-vous là demain ?",
       "gheg": "A je këtu nesër?",
@@ -477,7 +459,7 @@
       "notes": "Particule 'A' interrogative en gheg."
     },
     {
-      "id": 51,
+      "id": 49,
       "originalId": 60,
       "french": "Quel est votre numéro de téléphone ?",
       "gheg": "Cili është numri jot i telefonit?",
@@ -486,7 +468,7 @@
       "notes": "Possessif: Gheg 'jot' (informel) vs Tosk 'juaj' (formel)."
     },
     {
-      "id": 52,
+      "id": 50,
       "originalId": 61,
       "french": "Rencontrons-nous demain.",
       "gheg": "Hajde takohemi nesër.",
@@ -495,7 +477,7 @@
       "notes": "Exhortation: Gheg 'Hajde...' vs Tosk 'Le të...'."
     },
     {
-      "id": 53,
+      "id": 51,
       "originalId": 62,
       "french": "À plus tard ! Salut !",
       "gheg": "Shihemi mavonë! Diten e mirë!",
@@ -504,7 +486,7 @@
       "notes": "Gheg 'mavonë' vs Tosk 'më vonë'. Gheg 'Diten e mirë' (bonne journée) vs Tosk 'Mirupafshim' (au revoir)."
     },
     {
-      "id": 54,
+      "id": 52,
       "originalId": 63,
       "french": "Avez-vous besoin d'aide ?",
       "gheg": "A keni nevojë për ndihmë?",
@@ -513,7 +495,7 @@
       "notes": "Identique dans les deux dialectes."
     },
     {
-      "id": 55,
+      "id": 53,
       "originalId": 64,
       "french": "Pouvez-vous m'aider?",
       "gheg": "A munesh me mnimu?",
@@ -522,106 +504,34 @@
       "notes": "Gheg 'munesh me mnimu' (forme contractée) vs Tosk 'mund të më ndihmoni'."
     },
     {
-      "id": 56,
-      "originalId": 65,
-      "french": "Parlez-vous russe ?",
-      "gheg": "A fol rusisht?",
-      "tosk": "A flet rusisht?",
-      "category": "Langues & Identité",
-      "notes": "Gheg 'fol' vs Tosk 'flet'."
-    },
-    {
-      "id": 57,
-      "originalId": 66,
-      "french": "Je parle un peu arabe.",
-      "gheg": "Unë muj me fol pak arabisht.",
-      "tosk": "Unë mund të flas pak arabisht.",
-      "category": "Langues & Identité",
-      "notes": "Gheg 'muj me fol' vs Tosk 'mund të flas'."
-    },
-    {
-      "id": 58,
-      "originalId": 67,
-      "french": "J'apprends l'espagnol en ce moment.",
-      "gheg": "Po msoj spanjollisht tash.",
-      "tosk": "Po mësoj spanjisht tani.",
-      "category": "Langues & Identité",
-      "notes": "Gheg 'spanjollisht tash' vs Tosk 'spanjisht tani'."
-    },
-    {
-      "id": 59,
+      "id": 54,
       "originalId": 68,
       "french": "Êtes-vous britannique ?",
       "gheg": "A je anglez?",
       "tosk": "A je britanik?",
-      "category": "Langues & Identité",
+      "category": "Origine & Nationalités",
       "notes": "Gheg utilise souvent 'anglez', Tosk 'britanik'."
     },
     {
-      "id": 60,
+      "id": 55,
       "originalId": 69,
       "french": "Non, je ne suis pas allemand. Et vous ?",
       "gheg": "Jo, unë nuk jam gjerman. E ti?",
       "tosk": "Jo, unë nuk jam gjerman. Po ti?",
-      "category": "Langues & Identité",
+      "category": "Origine & Nationalités",
       "notes": "Gheg 'E ti?' vs Tosk 'Po ti?'."
     },
     {
-      "id": 61,
+      "id": 56,
       "originalId": 70,
       "french": "Oui, je suis américain.",
       "gheg": "Po, unë jam amerikan.",
       "tosk": "Po, unë jam amerikan.",
-      "category": "Langues & Identité",
+      "category": "Origine & Nationalités",
       "notes": "Identique dans les deux dialectes."
     },
     {
-      "id": 62,
-      "originalId": 71,
-      "french": "Pourquoi apprenez-vous le français ?",
-      "gheg": "Pse po mëson frëngjisht?",
-      "tosk": "Pse po mëson frëngjisht?",
-      "category": "Langues & Identité",
-      "notes": "Identique dans les deux dialectes."
-    },
-    {
-      "id": 63,
-      "originalId": 72,
-      "french": "J'apprends le portugais parce que je veux déménager au Brésil.",
-      "gheg": "Po mësoj portugalisht se po du me shku me jetu n'Brazil.",
-      "tosk": "Po mësoj portugalisht sepse dua të shpërngulem në Brazil.",
-      "category": "Langues & Identité",
-      "notes": "Gheg 'se po du me shku me jetu' vs Tosk 'sepse dua të shpërngulem'."
-    },
-    {
-      "id": 64,
-      "originalId": 73,
-      "french": "Je veux apprendre l'italien parce que j'ai des amis italiens.",
-      "gheg": "Po du me msu italisht se kom shoqni italianë.",
-      "tosk": "Dua të mësoj italisht sepse kam miq italianë.",
-      "category": "Langues & Identité",
-      "notes": "Gheg 'Po du me msu ... kom shoqni' vs Tosk 'Dua të mësoj ... kam miq'."
-    },
-    {
-      "id": 65,
-      "originalId": 74,
-      "french": "J'ai appris l'albanais parce que j'ai une petite amie albanaise originaire du Kosovo.",
-      "gheg": "Mësova shqip se e kom tdashurën shqiptare prej kosovës.",
-      "tosk": "Mësova shqip sepse kam një të dashur shqiptare nga Kosova.",
-      "category": "Langues & Identité",
-      "notes": "Gheg 'e kom tdashurën ... prej kosovës' vs Tosk 'kam një të dashur ... nga Kosova'."
-    },
-    {
-      "id": 66,
-      "originalId": 75,
-      "french": "C'est une langue intéressante.",
-      "gheg": "Është një gjuhë interesant.",
-      "tosk": "Është një gjuhë interesante.",
-      "category": "Langues & Identité",
-      "notes": "Accord de l'adjectif: Gheg 'interesant' vs Tosk 'interesante'."
-    },
-    {
-      "id": 67,
+      "id": 57,
       "originalId": 77,
       "french": "J'attends un ami.",
       "gheg": "Po pres një shok.",
@@ -630,7 +540,7 @@
       "notes": "'Ami': Gheg 'shok' vs Tosk 'mik'."
     },
     {
-      "id": 68,
+      "id": 58,
       "originalId": 78,
       "french": "Avez-vous une cigarette?",
       "gheg": "A ki një cigare?",
@@ -639,7 +549,7 @@
       "notes": "Verbe avoir: Gheg 'ki' vs Tosk 'ke'."
     },
     {
-      "id": 69,
+      "id": 59,
       "originalId": 79,
       "french": "Désolé, mon pote. Je ne fume pas.",
       "gheg": "Më fal vlla. S'pi duhan.",
@@ -648,7 +558,7 @@
       "notes": "Terme affectueux: Gheg 'vlla' (mon frère) vs Tosk 'shoku' (l'ami)."
     },
     {
-      "id": 70,
+      "id": 60,
       "originalId": 80,
       "french": "Vous fumez ? Vous avez envie d'une cigarette ?",
       "gheg": "A pi duhan? A don një cigare?",
@@ -657,7 +567,7 @@
       "notes": "Gheg 'A don' vs Tosk 'A do'."
     },
     {
-      "id": 71,
+      "id": 61,
       "originalId": 81,
       "french": "Non, merci.",
       "gheg": "Jo, faleminderit.",
@@ -666,7 +576,7 @@
       "notes": "Identique dans les deux dialectes."
     },
     {
-      "id": 72,
+      "id": 62,
       "originalId": 83,
       "french": "Tu veux une bière ?",
       "gheg": "A don një birrë?",
@@ -675,7 +585,7 @@
       "notes": "Gheg 'don' vs Tosk 'do'."
     },
     {
-      "id": 73,
+      "id": 63,
       "originalId": 84,
       "french": "Je veux une bière, merci.",
       "gheg": "Po a bon një birrë, faleminderit.",
@@ -684,7 +594,7 @@
       "notes": "Gheg 'Po a bon...' (Est-ce que ça va pour une bière) vs Tosk 'Dua...'."
     },
     {
-      "id": 74,
+      "id": 64,
       "originalId": 85,
       "french": "Et une autre pour mon ami.",
       "gheg": "Edhe një tjetër për shokun tem.",
@@ -693,7 +603,7 @@
       "notes": "Gheg 'Edhe ... shokun tem' vs Tosk 'Dhe ... mikun tim'."
     },
     {
-      "id": 75,
+      "id": 65,
       "originalId": 86,
       "french": "Deux bières, s'il vous plaît !",
       "gheg": "Dy birra tlutem!",
@@ -702,7 +612,7 @@
       "notes": "Gheg contracté 'tlutem' vs Tosk 'ju lutem'."
     },
     {
-      "id": 76,
+      "id": 66,
       "originalId": 87,
       "french": "Combien ça coûte?",
       "gheg": "Sa kushton?",
@@ -711,7 +621,7 @@
       "notes": "Identique dans les deux dialectes."
     },
     {
-      "id": 77,
+      "id": 67,
       "originalId": 88,
       "french": "Vous voulez du raki ?",
       "gheg": "A don raki?",
@@ -720,7 +630,7 @@
       "notes": "Gheg 'A don' vs Tosk 'Do'."
     },
     {
-      "id": 78,
+      "id": 68,
       "originalId": 90,
       "french": "Que fais-tu dans la vie?",
       "gheg": "Me çka merresh? / Qka punon?",
@@ -729,7 +639,7 @@
       "notes": "Gheg 'Me çka merresh? / Qka punon?' vs Tosk 'Me çfarë merresh për të jetuar?'."
     },
     {
-      "id": 79,
+      "id": 69,
       "originalId": 91,
       "french": "J'ai ma propre entreprise.",
       "gheg": "Unë kom biznisin tem.",
@@ -738,7 +648,7 @@
       "notes": "Gheg 'kom ... tem' vs Tosk 'kam ... tim'."
     },
     {
-      "id": 80,
+      "id": 70,
       "originalId": 94,
       "french": "Vous travaillez beaucoup ?",
       "gheg": "A punon shumë?",
@@ -747,7 +657,7 @@
       "notes": "Identique dans les deux dialectes."
     },
     {
-      "id": 81,
+      "id": 71,
       "originalId": 95,
       "french": "Je travaille beaucoup.",
       "gheg": "Unë punoj shumë.",
@@ -756,7 +666,7 @@
       "notes": "Identique dans les deux dialectes."
     },
     {
-      "id": 82,
+      "id": 72,
       "originalId": 96,
       "french": "J'aime mon travail.",
       "gheg": "M'pëlqen puna jem.",
@@ -765,7 +675,7 @@
       "notes": "Gheg 'jem' vs Tosk 'ime'."
     },
     {
-      "id": 83,
+      "id": 73,
       "originalId": 97,
       "french": "Travailler beaucoup ne me dérange pas.",
       "gheg": "Nuk mpengon me punu shumë.",
@@ -774,7 +684,7 @@
       "notes": "Gheg 'mpengon me punu' vs Tosk 'më shqetëson të punoj'."
     },
     {
-      "id": 84,
+      "id": 74,
       "originalId": 98,
       "french": "Depuis combien de temps occupez-vous ce poste ?",
       "gheg": "Sa kohë ki qe e bon qit punë?",
@@ -783,7 +693,7 @@
       "notes": "Gheg 'ki qe e bon qit punë' vs Tosk 'ke që e bën këtë punë'."
     },
     {
-      "id": 85,
+      "id": 75,
       "originalId": 99,
       "french": "Que faisiez-vous avant ?",
       "gheg": "Çka ki bo para ksaj pune?",
@@ -792,7 +702,7 @@
       "notes": "Gheg 'Çka ki bo para ksaj pune' vs Tosk 'Çfarë bëre më parë'."
     },
     {
-      "id": 86,
+      "id": 76,
       "originalId": 100,
       "french": "Quels autres emplois avez-vous occupés ?",
       "gheg": "Çfarë puna tjera ki pas?",
@@ -801,7 +711,7 @@
       "notes": "Gheg 'ki pas' vs Tosk 'keni pasur'."
     },
     {
-      "id": 87,
+      "id": 77,
       "originalId": 102,
       "french": "Avez-vous déjà été en Roumanie ?",
       "gheg": "A je kon najeherë n'Rumani?",
@@ -810,7 +720,7 @@
       "notes": "Participe 'été': Gheg 'kon' vs Tosk 'qenë'. Gheg 'najeherë' vs Tosk 'ndonjëherë'."
     },
     {
-      "id": 88,
+      "id": 78,
       "originalId": 103,
       "french": "Je suis allée en France à de nombreuses reprises.",
       "gheg": "Kom qenë në Francë shumë herë.",
@@ -819,7 +729,7 @@
       "notes": "Gheg 'Kom' vs Tosk 'Kam'."
     },
     {
-      "id": 89,
+      "id": 79,
       "originalId": 104,
       "french": "Je ne suis jamais allé en Chine.",
       "gheg": "Unë nuk jom kon kurrë n'Kinë.",
@@ -828,7 +738,7 @@
       "notes": "Gheg 'jom kon ... n'Kinë' vs Tosk 'kam qenë ... në Kinë'."
     },
     {
-      "id": 90,
+      "id": 80,
       "originalId": 105,
       "french": "Je vais souvent au Portugal.",
       "gheg": "Unë shkoj shpesh n'Portugali.",
@@ -837,7 +747,7 @@
       "notes": "Gheg contracte 'n'' pour la préposition 'në'."
     },
     {
-      "id": 91,
+      "id": 81,
       "originalId": 106,
       "french": "Je suis allé en Corée une fois.",
       "gheg": "Kom qenë një herë n'Kore.",
@@ -846,7 +756,7 @@
       "notes": "Gheg 'Kom ... n'Kore' vs Tosk 'Kam ... në Kore'."
     },
     {
-      "id": 92,
+      "id": 82,
       "originalId": 107,
       "french": "Avez-vous fait des études universitaires ?",
       "gheg": "A shkove në universitet?",
@@ -855,7 +765,7 @@
       "notes": "Identique dans les deux dialectes."
     },
     {
-      "id": 93,
+      "id": 83,
       "originalId": 108,
       "french": "Qu'as-tu étudié ?",
       "gheg": "Çka ki studiu?",
@@ -864,7 +774,7 @@
       "notes": "Gheg 'Çka ki studiu' (parfait composé) vs Tosk 'Çfarë studiove' (aoriste)."
     },
     {
-      "id": 94,
+      "id": 84,
       "originalId": 109,
       "french": "J'ai fréquenté trois universités différentes.",
       "gheg": "Kom shku në tre universitete të ndryshme.",
@@ -873,7 +783,7 @@
       "notes": "Gheg 'Kom shku' vs Tosk 'Shkova'."
     },
     {
-      "id": 95,
+      "id": 85,
       "originalId": 114,
       "french": "Que faites-vous pendant votre temps libre ?",
       "gheg": "Çka bon në kohën tonde të lirë?",
@@ -882,16 +792,7 @@
       "notes": "Gheg 'Çka bon ... tonde' vs Tosk 'Çfarë bën ... tënde'."
     },
     {
-      "id": 96,
-      "originalId": 115,
-      "french": "Durant mon temps libre, je lis, j'étudie les langues, je cours et je passe du temps avec mes amis.",
-      "gheg": "Në kohën tem të lirë lexoj, msoj gjuhë t'huja, ngaj edhe dal me shoqni tem.",
-      "tosk": "Në kohën time të lirë lexoj, studioj gjuhë të huaja, vrapoj dhe dal me miqtë e mi.",
-      "category": "Loisirs, Sport & Art de Vivre",
-      "notes": "Gheg 'tem ... msoj ... ngaj ... shoqni tem' (ngaj = courir) vs Tosk 'time ... studioj ... vrapoj ... miqtë e mi'."
-    },
-    {
-      "id": 97,
+      "id": 86,
       "originalId": 116,
       "french": "J'aime lire.",
       "gheg": "M'pëlqen me lexu.",
@@ -900,7 +801,7 @@
       "notes": "Gheg 'me lexu' vs Tosk 'të lexoj'."
     },
     {
-      "id": 98,
+      "id": 87,
       "originalId": 117,
       "french": "Je lis beaucoup, surtout de la science-fiction.",
       "gheg": "Lexoj shumë, kryesisht për sci-fi.",
@@ -909,16 +810,7 @@
       "notes": "Gheg utilise 'sci-fi', Tosk utilise 'fantastiko-shkencore'."
     },
     {
-      "id": 99,
-      "originalId": 118,
-      "french": "Et bien sûr, j'aime apprendre les langues.",
-      "gheg": "Edhe normalisht, m'pëlqen me msu gjuhë t'huja.",
-      "tosk": "Dhe sigurisht, më pëlqen të mësoj gjuhë të huaja.",
-      "category": "Loisirs, Sport & Art de Vivre",
-      "notes": "Gheg 'Edhe normalisht ... me msu gjuhë t'huja' vs Tosk 'Dhe sigurisht ... të mësoj gjuhë të huaja'."
-    },
-    {
-      "id": 100,
+      "id": 88,
       "originalId": 119,
       "french": "Je n'ai pas beaucoup de temps libre, je travaille beaucoup.",
       "gheg": "Nuk kom shumë kohë të lirë, punoj shumë.",
@@ -927,7 +819,7 @@
       "notes": "Gheg 'kom' vs Tosk 'kam'."
     },
     {
-      "id": 101,
+      "id": 89,
       "originalId": 120,
       "french": "Fréquentez-vous les bars et les restaurants ?",
       "gheg": "A shkoni n'bare edhe restorante?",
@@ -936,7 +828,7 @@
       "notes": "Gheg 'n'bare edhe' vs Tosk 'në bare dhe'."
     },
     {
-      "id": 102,
+      "id": 90,
       "originalId": 121,
       "french": "Oui bien sûr.",
       "gheg": "Po, patjetër.",
@@ -945,7 +837,7 @@
       "notes": "Gheg 'patjetër' vs Tosk 'sigurisht'."
     },
     {
-      "id": 103,
+      "id": 91,
       "originalId": 122,
       "french": "Tout le monde fait ça ici !",
       "gheg": "Krejt e bojnë qata këtu!",
@@ -954,7 +846,7 @@
       "notes": "'Tout le monde': Gheg 'Krejt' vs Tosk 'Të gjithë'. Gheg 'e bojnë qata' vs Tosk 'e bëjnë këtë'."
     },
     {
-      "id": 104,
+      "id": 92,
       "originalId": 123,
       "french": "Est-ce que tu vas souvent à la salle de sport ?",
       "gheg": "A shkon shumë n'gym?",
@@ -963,7 +855,7 @@
       "notes": "Gheg emprunte 'gym', Tosk 'palestër'."
     },
     {
-      "id": 105,
+      "id": 93,
       "originalId": 124,
       "french": "Je m'entraîne presque tous les jours.",
       "gheg": "Unë ushtroj gati për çdo ditë.",
@@ -972,7 +864,7 @@
       "notes": "S'entraîner: Gheg 'ushtroj' vs Tosk 'stërvitem'."
     },
     {
-      "id": 106,
+      "id": 94,
       "originalId": 125,
       "french": "Je fais de la musculation et je pratique les arts martiaux.",
       "gheg": "Unë qoj pesha edhe merrem me arte marciale.",
@@ -981,7 +873,7 @@
       "notes": "Soulever des poids: Gheg 'qoj pesha' vs Tosk 'ngre pesha'."
     },
     {
-      "id": 107,
+      "id": 95,
       "originalId": 126,
       "french": "J'habite près de la plage.",
       "gheg": "Unë jetoj afër pllazhës.",
@@ -990,7 +882,7 @@
       "notes": "Gheg 'afër pllazhës' vs Tosk 'pranë plazhit'."
     },
     {
-      "id": 108,
+      "id": 96,
       "originalId": 127,
       "french": "Quand il fait beau, je cours sur la plage.",
       "gheg": "Kur koha është e mirë, unë ngaj n'pllazh.",
@@ -999,7 +891,7 @@
       "notes": "Gheg 'koha ... ngaj n'pllazh' vs Tosk 'moti ... vrapoj në plazh'."
     },
     {
-      "id": 109,
+      "id": 97,
       "originalId": 128,
       "french": "Je dois faire beaucoup de sport car je travaille dans un bureau.",
       "gheg": "M'duhet me bo shumë sporte se punoj n'një zyre.",
@@ -1008,7 +900,7 @@
       "notes": "Gheg 'M'duhet me bo ... se punoj n'një zyre' vs Tosk 'Më duhet të bëj ... sepse punoj në një zyrë'."
     },
     {
-      "id": 110,
+      "id": 98,
       "originalId": 129,
       "french": "Quand je travaille, je suis toujours assis devant un ordinateur.",
       "gheg": "Kur punoj, rri gjithmonë para kompjuterit.",
@@ -1017,7 +909,7 @@
       "notes": "Identique dans les deux dialectes."
     },
     {
-      "id": 111,
+      "id": 99,
       "originalId": 130,
       "french": "Ce n'est pas bon pour votre corps et votre esprit.",
       "gheg": "Qikjo nuk është e shëndetshme për trupin edhe mendjen tonde.",
@@ -1026,7 +918,7 @@
       "notes": "Gheg 'Qikjo ... tonde' vs Tosk 'Kjo ... tuaj'."
     },
     {
-      "id": 112,
+      "id": 100,
       "originalId": 131,
       "french": "Quels sports pratiques-tu ?",
       "gheg": "Me çfarë sporte merresh?",
@@ -1035,7 +927,7 @@
       "notes": "Gheg 'Me çfarë sporte merresh' vs Tosk 'Çfarë lloj sportesh merresh'."
     },
     {
-      "id": 113,
+      "id": 101,
       "originalId": 132,
       "french": "Je joue au football, je vais à la salle de sport et je fais du jogging.",
       "gheg": "Unë luaj futboll, shkoj n'gym edhe ngaj.",
@@ -1044,7 +936,7 @@
       "notes": "Gheg 'shkoj n'gym edhe ngaj' vs Tosk 'shkoj në palestër dhe shkoj për vrap'."
     },
     {
-      "id": 114,
+      "id": 102,
       "originalId": 133,
       "french": "Quels plats me conseillez-vous d'essayer ?",
       "gheg": "Çfarë ushqimi më rekomandon me provu?",
@@ -1053,7 +945,7 @@
       "notes": "Gheg 'rekomandon me provu' vs Tosk 'rekomandoni të provoj'."
     },
     {
-      "id": 115,
+      "id": 103,
       "originalId": 134,
       "french": "Il y a beaucoup de types d'aliments différents que vous devriez essayer.",
       "gheg": "Ka shumë lloje të ndryshme ushqimesh që duhet me provu.",
@@ -1062,7 +954,7 @@
       "notes": "Gheg 'duhet me provu' vs Tosk 'duhet të provoni'."
     },
     {
-      "id": 116,
+      "id": 104,
       "originalId": 135,
       "french": "La ville est réputée pour sa cuisine, à la fois traditionnelle et moderne.",
       "gheg": "Qyteti është i famshëm për ushqim tradicional edhe moderne.",
@@ -1071,7 +963,7 @@
       "notes": "Gheg 'ushqim tradicional edhe moderne' vs Tosk 'kuzhinën e tij, si tradicionale ashtu edhe moderne'."
     },
     {
-      "id": 117,
+      "id": 105,
       "originalId": 136,
       "french": "Aimez-vous la cuisine mexicaine ?",
       "gheg": "A tpëlqen ushqimi meksikan?",
@@ -1080,7 +972,7 @@
       "notes": "Gheg familier 'A tpëlqen' vs Tosk formel 'A ju pëlqen'."
     },
     {
-      "id": 118,
+      "id": 106,
       "originalId": 137,
       "french": "J'aime beaucoup la cuisine mexicaine, elle est délicieuse.",
       "gheg": "M'pëlqen shumë ushqimi meksikan, është i shijshëm.",
@@ -1089,7 +981,7 @@
       "notes": "Identique avec légère variation orthographique ('M'pëlqen' vs 'Më pëlqen')."
     },
     {
-      "id": 119,
+      "id": 107,
       "originalId": 138,
       "french": "La cuisine italienne est également excellente.",
       "gheg": "Edhe ushqimi italian është shumë i mirë.",
@@ -1098,7 +990,7 @@
       "notes": "Gheg 'Edhe ... shumë i mirë' vs Tosk 'gjithashtu vërtet i mirë'."
     },
     {
-      "id": 120,
+      "id": 108,
       "originalId": 139,
       "french": "Je mange très souvent de la pizza, peut-être même trop.",
       "gheg": "Unë ha pica shumë shpesh, nashta tepër.",
@@ -1107,7 +999,7 @@
       "notes": "'Peut-être': Gheg 'nashta' vs Tosk 'ndoshta'."
     },
     {
-      "id": 121,
+      "id": 109,
       "originalId": 140,
       "french": "C'est pour ça que je dois faire beaucoup de sport !",
       "gheg": "Qikjo është arsyeja pse duhet me ushtru shumë!",
@@ -1116,7 +1008,7 @@
       "notes": "Gheg 'Qikjo ... me ushtru' vs Tosk 'Kjo ... të stërvitem'."
     },
     {
-      "id": 122,
+      "id": 110,
       "originalId": 141,
       "french": "Aimez-vous les kebabs ?",
       "gheg": "A tpëlqen qebapat?",
@@ -1125,7 +1017,7 @@
       "notes": "Gheg utilise le pluriel 'qebapat', Tosk utilise le singulier générique 'qebapi'."
     },
     {
-      "id": 123,
+      "id": 111,
       "originalId": 144,
       "french": "J'habitais en Allemagne.",
       "gheg": "Unë kom jetu në Gjermani.",
@@ -1134,7 +1026,7 @@
       "notes": "Gheg 'kom jetu' vs Tosk 'kam jetuar'."
     },
     {
-      "id": 124,
+      "id": 112,
       "originalId": 145,
       "french": "J'aime l'Allemagne, mais je préfère ma ville natale.",
       "gheg": "Më pëlqen Gjermania, ama preferoj vendlindjen tem.",
@@ -1143,7 +1035,7 @@
       "notes": "Gheg 'ama ... tem' vs Tosk 'por ... time'."
     },
     {
-      "id": 125,
+      "id": 113,
       "originalId": 146,
       "french": "À quoi ressemble votre pays ?",
       "gheg": "Qysh është vendi jot?",
@@ -1152,7 +1044,7 @@
       "notes": "Gheg 'Qysh ... jot' vs Tosk 'Si ... juaj'."
     },
     {
-      "id": 126,
+      "id": 114,
       "originalId": 147,
       "french": "La nourriture y est-elle bonne ?",
       "gheg": "A është ushqimi i mirë atje?",
@@ -1161,7 +1053,7 @@
       "notes": "Identique dans les deux dialectes."
     },
     {
-      "id": 127,
+      "id": 115,
       "originalId": 148,
       "french": "Qu'en penses-tu?",
       "gheg": "Çka menon ti?",

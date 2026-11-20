@@ -1239,7 +1239,9 @@ const EXCLUDED_IDS = new Set([
   // Groupe 2 : Doublons stricts
   34, 35, 76, 82,
   // Groupe 3 : Anecdotes et phrases trop spécifiques
-  7, 92, 93, 101, 110, 111, 112, 113, 142, 143, 89
+  7, 92, 93, 101, 110, 111, 112, 113, 142, 143, 89,
+  // Groupe 4 : Tout ce qui touche aux langues (parler/apprendre d'autres langues)
+  6, 8, 65, 66, 67, 71, 72, 73, 74, 75, 115, 118
 ]);
 
 const cleanedPhrases = phrases
@@ -1250,7 +1252,7 @@ const cleanedPhrases = phrases
     french: p.french,
     gheg: p.gheg,
     tosk: p.tosk,
-    category: p.category,
+    category: p.category === 'Langues & Identité' ? 'Origine & Nationalités' : p.category,
     notes: p.notes
   }));
 
