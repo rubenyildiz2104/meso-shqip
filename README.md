@@ -39,13 +39,34 @@ Une application web progressive (PWA) épurée et moderne conçue pour apprendre
 
 ---
 
+## ✨ Nouveautés v1.1 (décembre 2026)
+
+- **Prononciation audio** : bouton « Écouter » sur chaque phrase (gheg et tosk) via la synthèse vocale de l'appareil, voix albanaise `sq` si installée, vitesse réglable.
+- **Production écrite** : tapez la phrase en albanais, correction tolérante (accents et ponctuation optionnels, quasi-réponses signalées, les deux dialectes acceptés).
+- **QCM de reconnaissance** : 4 choix, distracteurs de la même catégorie.
+- **Objectif quotidien** de révisions avec barre de progression, meilleure série, taux de réussite.
+- **File de session stable** : les cartes échouées reviennent dans la session, les nouvelles phrases sont limitées par jour (et non par session), révisions triées par retard.
+- **Statistiques enrichies** : prévision des révisions sur 7 jours, progression par catégorie, badge « dues » dans l'en-tête.
+- **Bibliothèque** : recherche insensible aux accents, filtre par niveau (dues, reconnaissance, production, maîtrisées), badges d'échéance.
+- **PWA** : bannière de mise à jour, invite d'installation (Android/iOS), manifeste enrichi.
+- **Fiabilité** : dates en heure locale, compteur de révisions corrigé, sauvegarde importée validée et compatible avec les anciennes versions, tests unitaires (`npm test`).
+
+---
+
 ## 🚀 Lancer l'Application en Local
 
 Dans le terminal de votre projet :
 
 ```bash
 # Lancer le serveur de développement
+npm install
 npm run dev
+
+# Tests unitaires (moteur SRS + correction)
+npm test
+
+# Build de production
+npm run build
 ```
 
 Ouvrez l'URL affichée (ex. `http://localhost:5173`) dans votre navigateur !
