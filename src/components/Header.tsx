@@ -20,7 +20,7 @@ export const Header: React.FC<HeaderProps> = ({
   onTabChange,
   streak,
   dueToday = 0,
-  totalPhrasesCount = 115,
+  totalPhrasesCount = 177,
   onOpenDialectInfo,
 }) => {
   return (

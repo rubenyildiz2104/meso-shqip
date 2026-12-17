@@ -56,6 +56,10 @@ export interface AppState {
 
 const STORAGE_KEY = 'meso_shqip_app_state_v1';
 
+// Phrases removed in the everyday-Gheg cleanup (v1.2): their saved progress
+// is dropped on load/import so orphaned cards cannot block new-card limits.
+export const REMOVED_PHRASE_IDS = new Set([11,12,13,14,15,16,17,21,24,40,45,54,55,56,58,60,63,69,71,73,76,77,78,79,80,81,84,87,94,95,96,97,98,99,103,104,105,106,107,111,112,115]);
+
 export const DEFAULT_STATE: AppState = {
   settings: {
     primaryDialect: 'gheg',
@@ -149,7 +153,7 @@ export function sanitizeAppState(raw: unknown): AppState | null {
   if (rawCards && typeof rawCards === 'object') {
     for (const [key, value] of Object.entries(rawCards)) {
       const id = Number(key);
-      if (!Number.isInteger(id) || id <= 0 || !value || typeof value !== 'object') continue;
+      if (!Number.isInteger(id) || id <= 0 || REMOVED_PHRASE_IDS.has(id) || !value || typeof value !== 'object') continue;
       const c = value as Record<string, unknown>;
       cards[id] = {
         id,

@@ -106,6 +106,10 @@ describe('sanitizeAppState', () => {
     expect(state?.cards[1].dueDate).toBe('');
   });
 
+  it('drops progress for phrases removed in the v1.2 cleanup, keeps the rest', () => {
+    const state = sanitizeAppState({ cards: { 13: { stage: 'mastered' }, 2: { stage: 'production' }, 150: { stage: 'recognition' } } });
+    expect(Object.keys(state!.cards).sort()).toEqual(['150', '2']);
+  });
   it('rejects garbage', () => {
     expect(sanitizeAppState(null)).toBeNull();
     expect(sanitizeAppState({ hello: 'world' })).toBeNull();
