@@ -8,6 +8,7 @@ interface HeaderProps {
   activeTab: 'study' | 'library' | 'stats';
   onTabChange: (tab: 'study' | 'library' | 'stats') => void;
   streak: number;
+  dueToday?: number;
   totalPhrasesCount?: number;
   onOpenDialectInfo: () => void;
 }
@@ -18,7 +19,8 @@ export const Header: React.FC<HeaderProps> = ({
   activeTab,
   onTabChange,
   streak,
-  totalPhrasesCount = 127,
+  dueToday = 0,
+  totalPhrasesCount = 115,
   onOpenDialectInfo,
 }) => {
   return (
@@ -55,6 +57,12 @@ export const Header: React.FC<HeaderProps> = ({
                 <span>{streak} j</span>
               </div>
 
+              {dueToday > 0 && (
+                <div className="hidden min-[420px]:flex items-center gap-1 px-2 py-1 rounded-full bg-red-500/10 border border-red-500/30 text-red-400 text-xs font-bold" title="Révisions dues aujourd'hui">
+                  {dueToday} due{dueToday > 1 ? 's' : ''}
+                </div>
+              )}
+
               {/* Dialect Switcher */}
               <div className="flex items-center bg-slate-800 p-0.5 rounded-lg border border-slate-700/80">
                 <button
@@ -86,6 +94,7 @@ export const Header: React.FC<HeaderProps> = ({
                 onClick={onOpenDialectInfo}
                 className="p-1 sm:p-1.5 rounded-lg bg-slate-800/80 hover:bg-slate-800 text-slate-400 hover:text-slate-200 border border-slate-700 transition"
                 title="À propos des dialectes"
+                aria-label="À propos des dialectes"
               >
                 <Info className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
               </button>

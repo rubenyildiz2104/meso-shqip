@@ -1,11 +1,14 @@
 import React, { useState, useMemo } from 'react';
-import { Phrase, Dialect, CardProgress } from '../lib/srs';
+import { Phrase, Dialect, CardProgress, CardStage, isDue, isStarted } from '../lib/srs';
+import { phraseMatches } from '../lib/learning';
+import { SpeakButton } from './SpeakButton';
 import { Search, Bookmark, Star, ChevronDown, ChevronUp, Layers } from 'lucide-react';
 
 interface SentenceLibraryProps {
   phrases: Phrase[];
   cardsState: Record<number, CardProgress>;
   primaryDialect: Dialect;
+  speechRate?: number;
   onBookmarkCard: (phraseId: number) => void;
   onStudySinglePhrase: (phraseId: number) => void;
 }
@@ -14,12 +17,14 @@ export const SentenceLibrary: React.FC<SentenceLibraryProps> = ({
   phrases,
   cardsState,
   primaryDialect,
+  speechRate = 0.9,
   onBookmarkCard,
   onStudySinglePhrase,
 }) => {
   const [searchTerm, setSearchTerm] = useState('');
   const [selectedCategory, setSelectedCategory] = useState<string>('all');
   const [onlyBookmarked, setOnlyBookmarked] = useState(false);
+  const [stageFilter, setStageFilter] = useState<'all' | CardStage | 'due' | 'unstarted'>('all');
   const [expandedId, setExpandedId] = useState<number | null>(null);
 
   // Extract unique categories
@@ -28,28 +33,28 @@ export const SentenceLibrary: React.FC<SentenceLibraryProps> = ({
     return ['all', ...Array.from(set)];
   }, [phrases]);
 
-  // Filter phrases
+  // Filter phrases (diacritic-insensitive search)
   const filteredPhrases = useMemo(() => {
-    const term = searchTerm.toLowerCase().trim();
     return phrases.filter((p) => {
-      // Category match
-      if (selectedCategory !== 'all' && p.category !== selectedCategory) {
-        return false;
+      if (selectedCategory !== 'all' && p.category !== selectedCategory) return false;
+      if (onlyBookmarked && !cardsState[p.id]?.isBookmarked) return false;
+      const card = cardsState[p.id];
+      if (stageFilter === 'due' && !isDue(card)) return false;
+      if (stageFilter === 'unstarted' && isStarted(card)) return false;
+      if (stageFilter !== 'all' && stageFilter !== 'due' && stageFilter !== 'unstarted') {
+        if (!isStarted(card) || card?.stage !== stageFilter) return false;
       }
-      // Bookmark match
-      if (onlyBookmarked && !cardsState[p.id]?.isBookmarked) {
-        return false;
-      }
-      // Search match
-      if (!term) return true;
-      return (
-        p.french.toLowerCase().includes(term) ||
-        p.gheg.toLowerCase().includes(term) ||
-        p.tosk.toLowerCase().includes(term) ||
-        p.id.toString() === term
-      );
+      return phraseMatches(p, searchTerm);
     });
-  }, [phrases, searchTerm, selectedCategory, onlyBookmarked, cardsState]);
+  }, [phrases, searchTerm, selectedCategory, onlyBookmarked, stageFilter, cardsState]);
+
+  const stageLabels: Record<CardStage, string> = {
+    preview: 'Découverte',
+    recognition: 'Reconnaissance',
+    production: 'Production',
+    mastered: 'Maîtrisé',
+  };
+
 
   return (
     <div className="max-w-4xl mx-auto px-4 py-6">
@@ -110,6 +115,31 @@ export const SentenceLibrary: React.FC<SentenceLibraryProps> = ({
         </div>
       </div>
 
+      {/* Stage filter */}
+      <div className="flex items-center gap-2 mb-4 overflow-x-auto pb-1 scrollbar-none" role="group" aria-label="Filtrer par niveau">
+        {([
+          ['all', 'Tous niveaux'],
+          ['due', 'Dues aujourd\'hui'],
+          ['unstarted', 'Pas commencées'],
+          ['recognition', 'Reconnaissance'],
+          ['production', 'Production'],
+          ['mastered', 'Maîtrisées'],
+        ] as const).map(([value, label]) => (
+          <button
+            key={value}
+            onClick={() => setStageFilter(value)}
+            aria-pressed={stageFilter === value}
+            className={`px-3 py-1 text-xs font-semibold rounded-full whitespace-nowrap transition ${
+              stageFilter === value
+                ? 'bg-slate-100 text-slate-900 shadow-sm'
+                : 'bg-slate-950 text-slate-400 hover:bg-slate-800 hover:text-slate-200 border border-slate-800'
+            }`}
+          >
+            {label}
+          </button>
+        ))}
+      </div>
+
       {/* Phrases Count info */}
       <div className="flex items-center justify-between text-xs text-slate-400 mb-3 px-1">
         <span>
@@ -124,7 +154,13 @@ export const SentenceLibrary: React.FC<SentenceLibraryProps> = ({
       <div className="space-y-3">
         {filteredPhrases.length === 0 ? (
           <div className="text-center py-12 bg-slate-900/50 rounded-2xl border border-slate-800/80">
-            <p className="text-slate-400 text-sm">Aucune phrase ne correspond à votre recherche.</p>
+            <p className="text-slate-400 text-sm mb-4">Aucune phrase ne correspond à ces filtres.</p>
+            <button
+              onClick={() => { setSearchTerm(''); setSelectedCategory('all'); setOnlyBookmarked(false); setStageFilter('all'); }}
+              className="px-4 py-2 rounded-xl bg-red-600 hover:bg-red-500 text-white text-xs font-bold transition"
+            >
+              Réinitialiser les filtres
+            </button>
           </div>
         ) : (
           filteredPhrases.map((phrase) => {
@@ -146,9 +182,14 @@ export const SentenceLibrary: React.FC<SentenceLibraryProps> = ({
                     <span className="text-[11px] text-slate-400 font-medium px-2 py-0.5 rounded bg-slate-950 border border-slate-800">
                       {phrase.category}
                     </span>
-                    {stage && (
+                    {isStarted(card) && stage && (
                       <span className="text-[10px] text-emerald-400 bg-emerald-500/10 px-1.5 py-0.5 rounded border border-emerald-500/20">
-                        {stage}
+                        {stageLabels[stage]}
+                      </span>
+                    )}
+                    {isDue(card) && (
+                      <span className="text-[10px] font-bold text-red-400 bg-red-500/10 px-1.5 py-0.5 rounded border border-red-500/30">
+                        Due
                       </span>
                     )}
                   </div>
@@ -159,6 +200,7 @@ export const SentenceLibrary: React.FC<SentenceLibraryProps> = ({
                       onClick={() => onStudySinglePhrase(phrase.id)}
                       className="p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800 transition"
                       title="S'entraîner sur cette phrase"
+                      aria-label={`S'entraîner sur la phrase ${phrase.id}`}
                     >
                       <Layers className="w-4 h-4 text-slate-400 hover:text-red-400" />
                     </button>
@@ -172,6 +214,8 @@ export const SentenceLibrary: React.FC<SentenceLibraryProps> = ({
                           : 'text-slate-500 hover:text-slate-300 hover:bg-slate-800'
                       }`}
                       title={isBookmarked ? 'Retirer des favoris' : 'Ajouter aux favoris'}
+                      aria-label={isBookmarked ? 'Retirer des favoris' : 'Ajouter aux favoris'}
+                      aria-pressed={isBookmarked}
                     >
                       <Star className={`w-4 h-4 ${isBookmarked ? 'fill-amber-400' : ''}`} />
                     </button>
@@ -193,9 +237,10 @@ export const SentenceLibrary: React.FC<SentenceLibraryProps> = ({
                         : 'bg-slate-950/40 border-slate-800/60 text-slate-300'
                     }`}
                   >
-                    <span className="text-[10px] uppercase font-bold text-blue-400 block mb-0.5">
-                      Gheg
-                    </span>
+                    <div className="flex items-center justify-between mb-0.5">
+                      <span className="text-[10px] uppercase font-bold text-blue-400">Gheg</span>
+                      <SpeakButton text={phrase.gheg} rate={speechRate} />
+                    </div>
                     <p className="text-sm font-medium">{phrase.gheg}</p>
                   </div>
 
@@ -207,9 +252,10 @@ export const SentenceLibrary: React.FC<SentenceLibraryProps> = ({
                         : 'bg-slate-950/40 border-slate-800/60 text-slate-300'
                     }`}
                   >
-                    <span className="text-[10px] uppercase font-bold text-emerald-400 block mb-0.5">
-                      Tosk (Standard)
-                    </span>
+                    <div className="flex items-center justify-between mb-0.5">
+                      <span className="text-[10px] uppercase font-bold text-emerald-400">Tosk (Standard)</span>
+                      <SpeakButton text={phrase.tosk} rate={speechRate} />
+                    </div>
                     <p className="text-sm font-medium">{phrase.tosk}</p>
                   </div>
                 </div>
